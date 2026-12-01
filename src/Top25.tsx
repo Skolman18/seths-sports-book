@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { CONFERENCE_ORDER, TEAM_CONFERENCE } from './fbs'
 import { Logo } from './Logo'
+import { Playoff } from './Playoff'
 import teamBankJson from '../data/team-bank.json'
 
 /* ------------------------------------------------------------------ */
@@ -908,6 +909,8 @@ export function Top25() {
           )}
         </section>
       </div>
+
+      <Playoff ranked={custom} rv={rv} bank={bank} />
 
       {/* Shareable card — a small footnote at the very bottom, not a big button. */}
       <p className="card-download-note">
