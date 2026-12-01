@@ -273,3 +273,68 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
 }
 .rv-votes { font-size: 13px; color: #cfc9bb; white-space: nowrap; }
 .card-footer-preview { text-align: center; color: #d8d2c4; margin: 12px 0 0; }
+
+/* ---------------- Playoff builder ---------------- */
+.playoff-panel { margin-top: 20px; }
+.playoff-panel h3 { margin: 0 0 8px; font-size: 15px; color: #e8e6e1; }
+.po-formats { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
+.po-note, .po-hint { color: #b9b7b2; font-size: 13px; margin: 0 0 6px; max-width: 70ch; }
+.po-hint { color: #8f897b; }
+.po-meta { color: #c9a227; font-size: 13px; font-weight: 600; margin: 0 0 14px; }
+.po-custom { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
+.po-custom label, .po-champ-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #a49d8d; }
+.po-custom input, .po-custom select, .po-champ-grid select {
+  background: #1b1915; color: #e8e6e1; border: 1px solid #4a4030; border-radius: 6px;
+  padding: 7px 8px; font: inherit; font-size: 14px;
+}
+.po-custom input { width: 80px; }
+.po-champs { border: 1px solid #3a3226; border-radius: 8px; padding: 10px 12px; margin-bottom: 16px; }
+.po-champs summary { cursor: pointer; color: #e8e6e1; font-weight: 600; font-size: 14px; }
+.po-champs[open] summary { margin-bottom: 8px; }
+.po-champ-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.po-field { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; margin-bottom: 18px; }
+.po-seeds { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 16px; }
+.po-out { columns: 1; opacity: .75; }
+.po-seeds li { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid #2c271f; break-inside: avoid; font-size: 14px; color: #e8e6e1; }
+.po-team { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.po-why { color: #8f897b; font-size: 12px; white-space: nowrap; }
+.po-bracket-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.po-bracket-head h3 { margin: 0; }
+.po-actions { display: flex; gap: 8px; }
+
+.bracket { display: flex; gap: 14px; overflow-x: auto; padding: 6px 2px 12px; }
+.bk-round { display: flex; flex-direction: column; min-width: 190px; flex: 0 0 190px; }
+.bk-round-name { font-size: 12px; font-weight: 700; color: #c9a227; margin-bottom: 8px; white-space: nowrap; }
+.bk-matches { display: flex; flex-direction: column; justify-content: space-around; flex: 1; gap: 8px; min-height: calc(var(--rows) * 70px); }
+.bk-match { border: 1px solid #3a3226; border-radius: 8px; overflow: hidden; background: #16140f; }
+.bk-byematch { opacity: .55; }
+.bk-slot {
+  display: flex; align-items: center; gap: 7px; width: 100%; padding: 6px 8px; min-height: 30px;
+  background: none; border: 0; color: #e8e6e1; font: inherit; font-size: 13px; text-align: left; cursor: pointer;
+}
+.bk-slot + .bk-slot { border-top: 1px solid #2c271f; }
+button.bk-slot:hover:not(:disabled) { background: #221f18; }
+button.bk-slot:focus-visible { outline: 2px solid #c9a227; outline-offset: -2px; }
+.bk-slot:disabled { cursor: default; }
+.bk-won { background: #2a2414; font-weight: 700; box-shadow: inset 3px 0 0 #c9a227; }
+.bk-lost { color: #6f695c; }
+.bk-lost .bk-name { text-decoration: line-through; text-decoration-color: #4a4030; }
+.bk-tbd { color: #7d776a; font-size: 12px; font-style: italic; cursor: default; }
+.bk-seed { width: 18px; flex: none; text-align: right; color: #c9a227; font-weight: 700; font-size: 12px; }
+.bk-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk-tag { font-size: 10px; color: #8f897b; border: 1px solid #3a3226; border-radius: 4px; padding: 0 4px; }
+.bk-champ-col { flex-basis: 170px; min-width: 170px; }
+.bk-champ {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center;
+  border: 2px solid #c9a227; border-radius: 10px; padding: 14px 10px; background: #221d10; color: #e8e6e1;
+}
+.bk-champ strong { font-size: 15px; }
+.bk-champ span { font-size: 12px; color: #c9a227; }
+.bk-champ-empty { border-style: dashed; border-color: #4a4030; background: none; }
+.bk-champ-empty span { color: #7d776a; }
+
+@media (max-width: 720px) {
+  .po-field { grid-template-columns: 1fr; }
+  .po-seeds { columns: 1; }
+  .bk-round { min-width: 170px; flex-basis: 170px; }
+}
