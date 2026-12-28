@@ -10,7 +10,7 @@ Work on other branches isn't shown here. `node scripts/agent/agent.mjs status` s
 
 - Status: **active** · level: advanced · owner: claude · branch: `task/T-001`
 - Files: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `ROADMAP.md`, `ARCHITECTURE.md`, `TESTING.md`, `agent.config.json`, `docs/ai-workflow.md`, `docs/rules/**`, `scripts/agent/**`, `.githooks/**`, `.github/**`, `.gitignore`
-- Checks: not run on this work yet
+- Checks: 58a61e853559 · 2026-12-28T17:29Z · file check passed (17 files), workflow tests 13 passed
 - Review: none
 
 No log entry yet.
