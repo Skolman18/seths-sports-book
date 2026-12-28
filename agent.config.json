@@ -1,0 +1,8 @@
+{
+  "name": "Seth's Sports Book",
+  "install": "npm ci --no-audit --no-fund",
+  "checks": [
+    {"name": "Type check and build", "run": "npm run build", "when": ["src/**", "data/**", "index.html", "package.json", "package-lock.json", "tsconfig.json", "vite.config.ts"]}
+  ],
+  "sensitive": []
+}
